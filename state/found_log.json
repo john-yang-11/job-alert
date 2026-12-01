@@ -1181,5 +1181,33 @@
   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
   "source": "board",
   "found_at": "2026-12-01T04:14:47.292509+00:00"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Software Engineer Intern - iOS",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
+  "source": "repo",
+  "found_at": "2026-12-01T23:01:55.769767+00:00"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Software Engineering Intern, iOS",
+  "url": "https://go.vansh.nyc/1Np",
+  "source": "repo",
+  "found_at": "2026-12-01T23:01:55.769767+00:00"
+ },
+ {
+  "company": "ASML",
+  "title": "Firmware Engineer Intern",
+  "url": "https://go.vansh.nyc/1NN",
+  "source": "repo",
+  "found_at": "2026-12-01T23:01:55.769767+00:00"
+ },
+ {
+  "company": "robinhood",
+  "title": "Software Engineering Intern, iOS (Summer 2027)",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+  "source": "board",
+  "found_at": "2026-12-01T23:08:09.174352+00:00"
  }
 ]
