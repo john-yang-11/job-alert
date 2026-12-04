@@ -516,7 +516,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-04T10:16:05.356184+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "ashby",
   "slug": "aquatic"
  },
@@ -1154,12 +1154,6 @@
   "checked_at": "2026-11-14T22:58:59.540369+00:00",
   "platform": "greenhouse",
   "slug": "twilio"
- },
- "twitter": {
-  "checked_at": "2026-11-14T22:58:59.867289+00:00",
-  "consecutive_failures": 5,
-  "platform": "greenhouse",
-  "slug": "xai"
  },
  "uber": {
   "checked_at": "2026-11-13T02:47:17.068570+00:00",
