@@ -57,7 +57,7 @@
   "slug": null
  },
  "Axon": {
-  "checked_at": "2026-10-28T05:27:30.552598+00:00",
+  "checked_at": "2026-12-04T10:17:48.275233+00:00",
   "platform": "greenhouse",
   "slug": "axon"
  },
@@ -495,7 +495,7 @@
   "slug": null
  },
  "anduril": {
-  "checked_at": "2026-11-04T01:14:09.091607+00:00",
+  "checked_at": "2026-12-04T10:15:00.366099+00:00",
   "platform": "greenhouse",
   "slug": "andurilindustries"
  },
@@ -513,6 +513,12 @@
   "checked_at": "2026-11-09T00:00:04.081424+00:00",
   "platform": null,
   "slug": null
+ },
+ "aquatic": {
+  "checked_at": "2026-12-04T10:16:05.356184+00:00",
+  "consecutive_failures": 1,
+  "platform": "ashby",
+  "slug": "aquatic"
  },
  "asana": {
   "checked_at": "2026-11-14T13:27:07.827175+00:00",
@@ -1151,7 +1157,7 @@
  },
  "twitter": {
   "checked_at": "2026-11-14T22:58:59.867289+00:00",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "platform": "greenhouse",
   "slug": "xai"
  },
