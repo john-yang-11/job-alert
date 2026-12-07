@@ -1157,9 +1157,9 @@
   "slug": "twilio"
  },
  "uber": {
-  "checked_at": "2026-11-13T02:47:17.068570+00:00",
-  "platform": null,
-  "slug": null
+  "checked_at": "2026-12-07T01:26:13.533578+00:00",
+  "platform": "jobfeed",
+  "slug": "https://jobs.uber.com/jobs/xml/?rss=true"
  },
  "uber career prep": {
   "checked_at": "2026-11-13T18:29:55.547063+00:00",
