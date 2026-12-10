@@ -1412,5 +1412,26 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159",
   "source": "board",
   "found_at": "2026-12-09T18:56:20.786185+00:00"
+ },
+ {
+  "company": "Waymo",
+  "title": "Software Engineer Intern - Multiple Teams",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+  "source": "repo",
+  "found_at": "2026-12-10T08:12:19.181747+00:00"
+ },
+ {
+  "company": "Waymo",
+  "title": "Infrastructure Software Engineer Intern, Simulation",
+  "url": "https://go.vansh.nyc/1W7",
+  "source": "repo",
+  "found_at": "2026-12-10T08:12:19.181747+00:00"
+ },
+ {
+  "company": "waymo",
+  "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+  "source": "board",
+  "found_at": "2026-12-10T08:18:00.796456+00:00"
  }
 ]
