@@ -385,7 +385,7 @@
  },
  "Spotify": {
   "checked_at": "2026-11-14T22:58:16.427538+00:00",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "platform": "lever",
   "slug": "spotify"
  },
@@ -515,12 +515,6 @@
   "checked_at": "2026-11-09T00:00:04.081424+00:00",
   "platform": null,
   "slug": null
- },
- "aquatic": {
-  "checked_at": "2026-12-08T19:47:24.473100+00:00",
-  "consecutive_failures": 5,
-  "platform": "ashby",
-  "slug": "aquatic"
  },
  "asana": {
   "checked_at": "2026-11-14T13:27:07.827175+00:00",
