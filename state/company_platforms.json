@@ -384,12 +384,6 @@
   "platform": "ashby",
   "slug": "snowflake"
  },
- "Spotify": {
-  "checked_at": "2026-11-14T22:58:16.427538+00:00",
-  "consecutive_failures": 5,
-  "platform": "lever",
-  "slug": "spotify"
- },
  "StockX": {
   "checked_at": "2026-11-14T22:58:24.397918+00:00",
   "platform": "greenhouse",
@@ -519,7 +513,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-12T09:27:44.792156+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "ashby",
   "slug": "aquatic"
  },
@@ -749,7 +743,6 @@
  },
  "fidelity": {
   "checked_at": "2026-11-14T18:50:32.316871+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-16T01:59:57.398146+00:00",
   "platform": "workdaysite",
   "slug": "wd1|fmr|FidelityCareers"
