@@ -1,6 +1,6 @@
 {
  "AMD": {
-  "checked_at": "2026-11-14T13:27:04.037681+00:00",
+  "checked_at": "2026-12-14T23:22:27.660818+00:00",
   "platform": "careersite",
   "slug": "https://careers.amd.com"
  },
@@ -37,7 +37,7 @@
   "slug": "accenture|wd103|AccentureCareers"
  },
  "Airbnb": {
-  "checked_at": "2026-11-14T13:26:49.293736+00:00",
+  "checked_at": "2026-12-14T23:21:26.475541+00:00",
   "platform": "greenhouse",
   "slug": "airbnb"
  },
@@ -47,7 +47,7 @@
   "slug": null
  },
  "Amazon": {
-  "checked_at": "2026-11-14T10:56:57.725434+00:00",
+  "checked_at": "2026-12-14T23:21:46.824006+00:00",
   "platform": "amazon",
   "slug": "amazon"
  },
@@ -304,7 +304,7 @@
   "slug": "pnc|wd5|External"
  },
  "Palantir": {
-  "checked_at": "2026-11-14T13:26:15.589671+00:00",
+  "checked_at": "2026-12-14T23:20:55.503129+00:00",
   "platform": "lever",
   "slug": "palantir"
  },
@@ -477,12 +477,12 @@
   "slug": "adobe|wd5|external_experienced"
  },
  "affirm": {
-  "checked_at": "2026-11-14T13:26:41.280420+00:00",
+  "checked_at": "2026-12-14T23:21:20.358297+00:00",
   "platform": "greenhouse",
   "slug": "affirm"
  },
  "airtable": {
-  "checked_at": "2026-11-14T13:26:51.162174+00:00",
+  "checked_at": "2026-12-14T23:21:27.831241+00:00",
   "platform": "greenhouse",
   "slug": "airtable"
  },
@@ -513,12 +513,12 @@
  },
  "aquatic": {
   "checked_at": "2026-12-12T09:27:44.792156+00:00",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "platform": "ashby",
   "slug": "aquatic"
  },
  "asana": {
-  "checked_at": "2026-11-14T13:27:07.827175+00:00",
+  "checked_at": "2026-12-14T23:24:24.203949+00:00",
   "platform": "greenhouse",
   "slug": "asana"
  },
@@ -824,7 +824,7 @@
   "slug": "instacart"
  },
  "jane street": {
-  "checked_at": "2026-11-14T13:26:15.095678+00:00",
+  "checked_at": "2026-12-14T23:20:54.198073+00:00",
   "platform": "greenhouse",
   "slug": "janestreet"
  },
