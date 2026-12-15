@@ -113,7 +113,7 @@
   "slug": null
  },
  "DraftKings": {
-  "checked_at": "2026-11-14T10:58:23.215424+00:00",
+  "checked_at": "2026-12-15T01:40:27.158403+00:00",
   "platform": "jobfeed",
   "slug": "https://careers.draftkings.com/jobs/xml/?rss=true"
  },
@@ -144,7 +144,7 @@
   "slug": "gdit|wd5|External_Career_Site"
  },
  "GitHub": {
-  "checked_at": "2026-11-14T10:58:26.223545+00:00",
+  "checked_at": "2026-12-15T01:40:30.911446+00:00",
   "platform": "careersite",
   "slug": "https://www.github.careers"
  },
@@ -390,7 +390,7 @@
   "slug": "stockx"
  },
  "Stripe": {
-  "checked_at": "2026-11-14T10:57:34.197895+00:00",
+  "checked_at": "2026-12-15T01:39:17.136811+00:00",
   "platform": "greenhouse",
   "slug": "stripe"
  },
@@ -601,7 +601,7 @@
   "slug": null
  },
  "capital one": {
-  "checked_at": "2026-11-14T10:58:07.934509+00:00",
+  "checked_at": "2026-12-15T01:40:25.747665+00:00",
   "platform": "capitalone",
   "slug": "capitalone"
  },
@@ -641,7 +641,7 @@
   "slug": "cloudflare"
  },
  "coinbase": {
-  "checked_at": "2026-11-14T10:58:07.934461+00:00",
+  "checked_at": "2026-12-15T01:40:25.747632+00:00",
   "platform": "greenhouse",
   "slug": "coinbase"
  },
@@ -667,7 +667,7 @@
   "slug": null
  },
  "dandy": {
-  "checked_at": "2026-11-14T10:57:15.014515+00:00",
+  "checked_at": "2026-12-15T01:38:29.793501+00:00",
   "platform": "ashby",
   "slug": "dandy"
  },
@@ -722,7 +722,7 @@
   "slug": null
  },
  "duolingo": {
-  "checked_at": "2026-11-14T10:58:05.455507+00:00",
+  "checked_at": "2026-12-15T01:40:23.574347+00:00",
   "platform": "greenhouse",
   "slug": "duolingo"
  },
@@ -897,7 +897,7 @@
   "slug": "moelis|wd1|Experienced-Hires"
  },
  "mongoDB": {
-  "checked_at": "2026-11-14T10:58:37.495380+00:00",
+  "checked_at": "2026-12-15T01:41:21.523271+00:00",
   "platform": "greenhouse",
   "slug": "mongodb"
  },
@@ -942,7 +942,7 @@
   "slug": "https://careers.nutanix.com/jobs/xml/?rss=true"
  },
  "okta": {
-  "checked_at": "2026-11-14T10:58:53.038468+00:00",
+  "checked_at": "2026-12-15T01:41:38.100354+00:00",
   "platform": "greenhouse",
   "slug": "okta"
  },
@@ -962,7 +962,7 @@
   "slug": null
  },
  "plaid": {
-  "checked_at": "2026-11-14T10:58:55.095424+00:00",
+  "checked_at": "2026-12-15T01:41:40.508911+00:00",
   "platform": "ashby",
   "slug": "plaid"
  },
@@ -972,7 +972,7 @@
   "slug": null
  },
  "ramp": {
-  "checked_at": "2026-11-14T10:57:29.638350+00:00",
+  "checked_at": "2026-12-15T01:39:15.067927+00:00",
   "platform": "ashby",
   "slug": "ramp"
  },
@@ -1188,7 +1188,7 @@
   "slug": "waymo"
  },
  "wells fargo": {
-  "checked_at": "2026-11-14T10:57:43.194724+00:00",
+  "checked_at": "2026-12-15T01:39:41.400216+00:00",
   "platform": "jobfeed",
   "slug": "https://www.wellsfargojobs.com/jobs/xml/?rss=true"
  },
