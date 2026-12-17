@@ -225,7 +225,6 @@
  },
  "KLA": {
   "checked_at": "2026-11-14T18:51:55.471681+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-15T16:59:47.225507+00:00",
   "platform": "workday",
   "slug": "kla|wd1|Search"
@@ -513,7 +512,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-16T08:04:11.327251+00:00",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "platform": "ashby",
   "slug": "aquatic"
  },
