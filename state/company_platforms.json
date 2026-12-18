@@ -31,8 +31,7 @@
   "slug": "abercrombie|wd108|anf"
  },
  "Accenture": {
-  "checked_at": "2026-11-14T13:26:39.479638+00:00",
-  "deep_scanned_at": "2026-11-14T13:30:00.951806+00:00",
+  "checked_at": "2026-12-18T08:08:54.531217+00:00",
   "platform": "workday",
   "slug": "accenture|wd103|AccentureCareers"
  },
@@ -512,7 +511,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-17T23:04:24.198179+00:00",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "platform": "ashby",
   "slug": "aquatic"
  },
