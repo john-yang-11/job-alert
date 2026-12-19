@@ -149,7 +149,7 @@
  },
  "Github": {
   "checked_at": "2026-11-14T18:50:36.687578+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "careersite",
   "slug": "https://www.github.careers"
  },
@@ -374,7 +374,6 @@
  },
  "Snap": {
   "checked_at": "2026-11-21T21:15:17.360804+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-22T00:22:55.464488+00:00",
   "platform": "workdaysite",
   "slug": "wd1|snapchat|snap"
@@ -513,7 +512,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-19T02:40:48.932241+00:00",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "platform": "ashby",
   "slug": "aquatic"
  },
@@ -743,7 +742,6 @@
  },
  "fidelity": {
   "checked_at": "2026-11-14T18:50:32.316871+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-16T01:59:57.398146+00:00",
   "platform": "workdaysite",
   "slug": "wd1|fmr|FidelityCareers"
