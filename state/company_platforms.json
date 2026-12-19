@@ -149,7 +149,7 @@
  },
  "Github": {
   "checked_at": "2026-11-14T18:50:36.687578+00:00",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "platform": "careersite",
   "slug": "https://www.github.careers"
  },
@@ -512,7 +512,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-19T02:40:48.932241+00:00",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "platform": "ashby",
   "slug": "aquatic"
  },
