@@ -147,12 +147,6 @@
   "platform": "careersite",
   "slug": "https://www.github.careers"
  },
- "Github": {
-  "checked_at": "2026-11-14T18:50:36.687578+00:00",
-  "consecutive_failures": 5,
-  "platform": "careersite",
-  "slug": "https://www.github.careers"
- },
  "Google": {
   "checked_at": "2026-12-04T07:32:40.359542+00:00",
   "platform": null,
@@ -509,6 +503,12 @@
   "checked_at": "2026-11-09T00:00:04.081424+00:00",
   "platform": null,
   "slug": null
+ },
+ "aquatic": {
+  "checked_at": "2026-12-20T06:10:52.746764+00:00",
+  "consecutive_failures": 1,
+  "platform": "ashby",
+  "slug": "aquatic"
  },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
