@@ -506,7 +506,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-21T17:12:22.849505+00:00",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "platform": "ashby",
   "slug": "aquatic"
  },
@@ -706,7 +706,7 @@
  },
  "docusign": {
   "checked_at": "2026-11-15T02:33:02.725483+00:00",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "platform": "careersite",
   "slug": "https://careers.docusign.com"
  },
