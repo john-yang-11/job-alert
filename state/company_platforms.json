@@ -504,6 +504,12 @@
   "platform": null,
   "slug": null
  },
+ "aquatic": {
+  "checked_at": "2026-12-23T07:08:51.383650+00:00",
+  "consecutive_failures": 1,
+  "platform": "ashby",
+  "slug": "aquatic"
+ },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
   "platform": "greenhouse",
@@ -697,12 +703,6 @@
   "checked_at": "2026-11-09T16:08:40.325188+00:00",
   "platform": null,
   "slug": null
- },
- "docusign": {
-  "checked_at": "2026-11-15T02:33:02.725483+00:00",
-  "consecutive_failures": 5,
-  "platform": "careersite",
-  "slug": "https://careers.docusign.com"
  },
  "doordash": {
   "checked_at": "2026-11-09T16:08:47.238518+00:00",
