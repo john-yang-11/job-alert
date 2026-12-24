@@ -503,6 +503,12 @@
   "platform": null,
   "slug": null
  },
+ "aquatic": {
+  "checked_at": "2026-12-24T20:38:22.437982+00:00",
+  "consecutive_failures": 1,
+  "platform": "ashby",
+  "slug": "aquatic"
+ },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
   "platform": "greenhouse",
