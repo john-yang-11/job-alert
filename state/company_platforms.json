@@ -87,6 +87,7 @@
  },
  "Caterpillar": {
   "checked_at": "2026-11-14T13:28:04.510084+00:00",
+  "consecutive_failures": 1,
   "platform": "jobfeed",
   "slug": "https://careers.caterpillar.com/jobs/xml/?rss=true"
  },
@@ -506,7 +507,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-23T07:08:51.383650+00:00",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "platform": "ashby",
   "slug": "aquatic"
  },
@@ -1208,6 +1209,7 @@
  },
  "zoox": {
   "checked_at": "2026-10-25T22:28:58.464240+00:00",
+  "consecutive_failures": 1,
   "platform": "lever",
   "slug": "zoox"
  }
