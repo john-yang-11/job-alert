@@ -303,7 +303,6 @@
  },
  "Palo Alto Networks": {
   "checked_at": "2026-11-14T18:52:13.554683+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-14T18:52:54.162156+00:00",
   "platform": "workday",
   "slug": "paloaltonetworks|wd5|panwexternalcareers"
@@ -505,7 +504,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-24T20:38:22.437982+00:00",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "platform": "ashby",
   "slug": "aquatic"
  },

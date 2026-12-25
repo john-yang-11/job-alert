@@ -1,334 +1,5 @@
 [
  {
-  "company": "American Express",
-  "title": "Campus Undergraduate Summer Internship Program - Software Engineer 2027 - Enterprise Technology Services",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015722",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "American Express",
-  "title": "Undergraduate Program Software Engineer Intern, Enterprise Technology Services",
-  "url": "https://go.vansh.nyc/1dH",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Dell Technologies",
-  "title": "Software Engineering Undergraduate Intern, CSG",
-  "url": "https://go.vansh.nyc/1dN",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "American Express",
-  "title": "Undergraduate Program Cybersecurity AI Engineer Intern, Enterprise Technology Services",
-  "url": "https://go.vansh.nyc/1dS",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Northrop Grumman",
-  "title": "Flight Software Engineer Intern",
-  "url": "https://go.vansh.nyc/1dV",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Microsoft",
-  "title": "Software Engineer Intern, Teamwork Experiences",
-  "url": "https://go.vansh.nyc/1dY",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Hewlett Packard (HP)",
-  "title": "Software Engineering Intern, AIML Platform",
-  "url": "https://go.vansh.nyc/1e0",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Hewlett Packard (HP)",
-  "title": "Software Engineering Intern, Product & Developer Productivity",
-  "url": "https://go.vansh.nyc/1e4",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "Northrop Grumman",
-  "title": "Ground Software Engineer Intern",
-  "url": "https://go.vansh.nyc/1e5",
-  "source": "repo",
-  "found_at": "2026-11-03T20:55:53.518920+00:00"
- },
- {
-  "company": "raytheon",
-  "title": "Software Engineering Intern (Summer 2027)",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineering-Intern--Summer-2027-_01886446",
-  "source": "board",
-  "found_at": "2026-11-03T20:57:29.991344+00:00"
- },
- {
-  "company": "American Express",
-  "title": "Cybersecurity AI Engineer Intern - Enterprise Technology Services",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016065",
-  "source": "repo",
-  "found_at": "2026-11-04T01:14:06.165348+00:00"
- },
- {
-  "company": "HP Inc.",
-  "title": "Software Engineer Intern - AIML Platform - HP IQ",
-  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800",
-  "source": "repo",
-  "found_at": "2026-11-04T01:14:06.165348+00:00"
- },
- {
-  "company": "HP Inc.",
-  "title": "Software Engineer Intern - Product & Developer Productivity",
-  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803",
-  "source": "repo",
-  "found_at": "2026-11-04T01:14:06.165348+00:00"
- },
- {
-  "company": "T-Mobile",
-  "title": "T-Ads Software Engineer Intern",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381234",
-  "source": "repo",
-  "found_at": "2026-11-04T01:14:06.165348+00:00"
- },
- {
-  "company": "T-Mobile",
-  "title": "T-Ads Software Engineering Intern",
-  "url": "https://go.vansh.nyc/1er",
-  "source": "repo",
-  "found_at": "2026-11-04T01:14:06.165348+00:00"
- },
- {
-  "company": "T-mobile",
-  "title": "Summer 2027 Software Engineering Internship",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380652",
-  "source": "board",
-  "found_at": "2026-11-04T01:14:39.253454+00:00"
- },
- {
-  "company": "T-mobile",
-  "title": "Summer 2027 T-Ads Software Engineering Internship",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381234",
-  "source": "board",
-  "found_at": "2026-11-04T01:14:39.253454+00:00"
- },
- {
-  "company": "Northrop Grumman",
-  "title": "DevOps Software Engineering Intern",
-  "url": "https://go.vansh.nyc/1gk",
-  "source": "repo",
-  "found_at": "2026-11-04T16:11:10.044412+00:00"
- },
- {
-  "company": "Northrop Grumman",
-  "title": "Cybersecurity Software Engineering Intern",
-  "url": "https://go.vansh.nyc/1gl",
-  "source": "repo",
-  "found_at": "2026-11-04T16:11:10.044412+00:00"
- },
- {
-  "company": "figma",
-  "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-  "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-  "source": "board",
-  "found_at": "2026-11-04T22:08:47.759303+00:00"
- },
- {
-  "company": "leidos",
-  "title": "Software Engineering & AI Intern",
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
-  "source": "board",
-  "found_at": "2026-11-04T22:08:47.759303+00:00"
- },
- {
-  "company": "Wells Fargo",
-  "title": "Software Engineer Intern",
-  "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CITY-OF-LONDON/Technology-Internship-Program_R-581607",
-  "source": "repo",
-  "found_at": "2026-11-05T02:43:36.144927+00:00"
- },
- {
-  "company": "Figma",
-  "title": "PhD Intern - Software Engineer - Interaction Design",
-  "url": "https://boards.greenhouse.io/figma/jobs/6241542004",
-  "source": "repo",
-  "found_at": "2026-11-05T02:43:36.144927+00:00"
- },
- {
-  "company": "ASML",
-  "title": "Machine Learning and Image-Based EUV System Setup Intern",
-  "url": "https://go.vansh.nyc/1h9",
-  "source": "repo",
-  "found_at": "2026-11-05T02:43:36.144927+00:00"
- },
- {
-  "company": "Leidos",
-  "title": "Software Engineering & AI Intern",
-  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
-  "source": "repo",
-  "found_at": "2026-11-05T10:43:35.784111+00:00"
- },
- {
-  "company": "PayPal",
-  "title": "Machine Learning Engineer Intern",
-  "url": "https://paypal.eightfold.ai/careers/job/274922983149",
-  "source": "repo",
-  "found_at": "2026-11-05T10:43:35.784111+00:00"
- },
- {
-  "company": "Tencent",
-  "title": "Site Reliability Engineer (SRE) Intern, AI Infrastructure",
-  "url": "https://go.vansh.nyc/1hQ",
-  "source": "repo",
-  "found_at": "2026-11-05T10:43:35.784111+00:00"
- },
- {
-  "company": "Paypal",
-  "title": "Machine Learning Engineer Intern - Summer 2027",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
-  "source": "board",
-  "found_at": "2026-11-05T10:44:24.303567+00:00"
- },
- {
-  "company": "Paypal",
-  "title": "Machine Learning Engineer PhD Intern - Summer 2027",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579",
-  "source": "board",
-  "found_at": "2026-11-05T10:44:24.303567+00:00"
- },
- {
-  "company": "Paypal",
-  "title": "Software Engineer Intern - Summer 2027",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
-  "source": "board",
-  "found_at": "2026-11-05T10:44:24.303567+00:00"
- },
- {
-  "company": "Palantir",
-  "title": "Software Engineer, Internship - Sovereign AI Systems",
-  "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
-  "source": "board",
-  "found_at": "2026-11-05T18:40:35.557159+00:00"
- },
- {
-  "company": "Palantir Technologies",
-  "title": "Software Engineer Intern, Sovereign AI Systems",
-  "url": "https://go.vansh.nyc/1j0",
-  "source": "repo",
-  "found_at": "2026-11-06T00:06:28.420216+00:00"
- },
- {
-  "company": "T-mobile",
-  "title": "Summer 2027 Software Engineering Internship",
-  "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650",
-  "source": "board",
-  "found_at": "2026-11-06T00:07:00.789905+00:00"
- },
- {
-  "company": "zoox",
-  "title": "Software Engineer Intern, Autonomy Software [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
-  "source": "board",
-  "found_at": "2026-11-06T00:07:00.789905+00:00"
- },
- {
-  "company": "zoox",
-  "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-  "source": "board",
-  "found_at": "2026-11-06T00:07:00.789905+00:00"
- },
- {
-  "company": "zoox",
-  "title": "Software Engineer Intern, Software Systems [Summer 2027]",
-  "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-  "source": "board",
-  "found_at": "2026-11-06T00:07:00.789905+00:00"
- },
- {
-  "company": "Accenture",
-  "title": "Software Engineer Intern",
-  "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Belen/Software-Engineer-Intern_R00369515",
-  "source": "board",
-  "found_at": "2026-11-06T00:07:00.789905+00:00"
- },
- {
-  "company": "Zoox",
-  "title": "Software Engineer Intern - Software Systems",
-  "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply",
-  "source": "repo",
-  "found_at": "2026-11-06T06:31:55.533531+00:00"
- },
- {
-  "company": "Zoox",
-  "title": "Software Engineer Intern - Software Platforms & Product",
-  "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply",
-  "source": "repo",
-  "found_at": "2026-11-06T06:31:55.533531+00:00"
- },
- {
-  "company": "Zoox",
-  "title": "Software Engineer Intern - Autonomy Software",
-  "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877/apply",
-  "source": "repo",
-  "found_at": "2026-11-06T06:31:55.533531+00:00"
- },
- {
-  "company": "waymo",
-  "title": "2027 Summer Intern, MS/PhD, Software Engineer, Multiverse",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-  "source": "board",
-  "found_at": "2026-11-06T14:34:33.813948+00:00"
- },
- {
-  "company": "Tinder",
-  "title": "Backend Engineer Intern",
-  "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
-  "company": "Tinder",
-  "title": "Machine Learning Engineer Intern",
-  "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
-  "company": "Waymo",
-  "title": "Software Engineer Intern",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
-  "company": "DocuSign",
-  "title": "Software Engineering Intern, Self-Service Directory Diagnostics",
-  "url": "https://go.vansh.nyc/1kf",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
-  "company": "T-Mobile",
-  "title": "Software Engineer Intern, HR Data Products",
-  "url": "https://go.vansh.nyc/1kD",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
-  "company": "Notion",
-  "title": "Software Engineering Intern, Frontend",
-  "url": "https://go.vansh.nyc/1kP",
-  "source": "repo",
-  "found_at": "2026-11-06T20:31:49.386635+00:00"
- },
- {
   "company": "Notion",
   "title": "Software Engineering Intern, iOS",
   "url": "https://go.vansh.nyc/1kQ",
@@ -13956,5 +13627,376 @@
   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
   "source": "board",
   "found_at": "2026-12-25T07:42:41.787477+00:00"
+ },
+ {
+  "company": "Samsung Research America",
+  "title": "Software Engineer Intern - Knox Security",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+  "url": "https://lifeattiktok.com/search/7716921021072296245",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+  "url": "https://lifeattiktok.com/search/7717552744619428101",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Snap",
+  "title": "Software Engineer Intern - Summer 2027",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens",
+  "title": "Graduate Research and Software Development Intern - Ops-Sw",
+  "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "TikTok",
+  "title": "Software Engineer Intern - Video-on-Demand Algorithm",
+  "url": "https://lifeattiktok.com/search/7670281449669790005",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Nokia",
+  "title": "Machine Learning & AI Intern",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Anduril",
+  "title": "Software Engineer Intern - Connected Warfare",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+  "url": "https://www.tesla.com/careers/search/job/293239",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Machine Learning Software Engineer Intern - Information Security",
+  "url": "https://www.tesla.com/careers/search/job/293242",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Machine Learning and Artificial Intelligence Engineering Intern",
+  "url": "https://qualcomm.eightfold.ai/careers/job/446720740525",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Software Engineer Intern",
+  "url": "https://qualcomm.eightfold.ai/careers/job/446720740529",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Nokia",
+  "title": "Applied AI/ML Research Solutions Intern",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+  "url": "https://www.tesla.com/careers/search/job/293401",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Cell Data Engineering",
+  "url": "https://www.tesla.com/careers/search/job/293227",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Robotaxi Experience",
+  "url": "https://www.tesla.com/careers/search/job/293427",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Amazon",
+  "title": "Junior Software Development Engineer Intern - Junior Developer Program",
+  "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "State Street",
+  "title": "Software Engineer/AI Engineering Technology Intern",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Embedded Software Engineer Intern",
+  "url": "https://www.tesla.com/careers/search/job/293546",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Waymo",
+  "title": "Machine Learning Intern",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Adobe",
+  "title": "GTM AI Engineer Intern",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "General Dynamics Information Technology",
+  "title": "Artificial Intelligence/Machine Learning Intern, Defense Agencies",
+  "url": "https://go.vansh.nyc/1Xs",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Software Engineer Intern, Simulation",
+  "url": "https://go.vansh.nyc/1XB",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "TikTok",
+  "title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+  "url": "https://go.vansh.nyc/1XH",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Software Engineer Intern, OOP",
+  "url": "https://go.vansh.nyc/1Yb",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "General Dynamics Information Technology",
+  "title": "Artificial Intelligence / Software Developer Intern",
+  "url": "https://go.vansh.nyc/1YQ",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern, Eda Hav",
+  "url": "https://go.vansh.nyc/1Zh",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern, Lcs",
+  "url": "https://go.vansh.nyc/1Zi",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern, Eda",
+  "url": "https://go.vansh.nyc/1Zk",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "T-Mobile",
+  "title": "AI Engineer Intern",
+  "url": "https://go.vansh.nyc/20b",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "KLA",
+  "title": "Software Engineer Intern, Tooling Analytics & Automation",
+  "url": "https://go.vansh.nyc/20Q",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Data Engineer Intern",
+  "url": "https://go.vansh.nyc/22C",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "RTX",
+  "title": "Networking and Machine Learning Research Intern",
+  "url": "https://go.vansh.nyc/24e",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Disney",
+  "title": "AI Software Engineering Intern",
+  "url": "https://go.vansh.nyc/24Y",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Software Engineer Intern, Cyber",
+  "url": "https://go.vansh.nyc/25k",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern",
+  "url": "https://go.vansh.nyc/26v",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Engineering Intern",
+  "url": "https://go.vansh.nyc/26w",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program AI Software Development Intern",
+  "url": "https://go.vansh.nyc/26x",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+  "url": "https://go.vansh.nyc/26y",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Cisco",
+  "title": "Site Reliability Engineer I Intern",
+  "url": "https://go.vansh.nyc/27g",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Bosch",
+  "title": "Software Engineer Intern, Agentic AI Platform",
+  "url": "https://go.vansh.nyc/27t",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Robert Bosch LLC",
+  "title": "Software Engineering Intern, Agentic AI Platform",
+  "url": "https://go.vansh.nyc/284",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "Cyber Software Engineer Intern",
+  "url": "https://go.vansh.nyc/28v",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "ByteDance",
+  "title": "Software Engineer Project Intern, AI Agent Security",
+  "url": "https://go.vansh.nyc/28L",
+  "source": "repo",
+  "found_at": "2026-12-25T15:09:31.655818+00:00"
+ },
+ {
+  "company": "anduril",
+  "title": "2027 Software Engineer Intern - Connected Warfare",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "asana",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "asana",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "asana",
+  "title": "Software Engineer Intern",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "handshake",
+  "title": "Software Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "instacart",
+  "title": "Machine Learning Engineer, PhD Intern",
+  "url": "https://instacart.careers/job/?gh_jid=8487902",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "instacart",
+  "title": "Machine Learning PhD Intern, Economics",
+  "url": "https://instacart.careers/job/?gh_jid=8487972",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "uber",
+  "title": "Software Engineering Intern (PhD)",
+  "url": "https://jobs.uber.com/en/jobs/306243/",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
+ },
+ {
+  "company": "waymo",
+  "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+  "source": "board",
+  "found_at": "2026-12-25T15:17:17.520762+00:00"
  }
 ]
