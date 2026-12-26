@@ -1,12 +1,5 @@
 [
  {
-  "company": "General Dynamics Information Technology",
-  "title": "Artificial Intelligence / Software Developer Intern",
-  "url": "https://go.vansh.nyc/1YQ",
-  "source": "repo",
-  "found_at": "2026-12-16T07:59:09.723458+00:00"
- },
- {
   "company": "Siemens Digital Industries Software",
   "title": "Strategic Student Program Software Development Intern, Eda Hav",
   "url": "https://go.vansh.nyc/1Zh",
@@ -13998,5 +13991,12 @@
   "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
   "source": "board",
   "found_at": "2026-12-26T14:32:40.941554+00:00"
+ },
+ {
+  "company": "uber",
+  "title": "Software Engineering Intern (PhD)",
+  "url": "https://jobs.uber.com/en/jobs/306243/",
+  "source": "priority",
+  "found_at": "2026-12-26T18:28:50.024725+00:00"
  }
 ]
