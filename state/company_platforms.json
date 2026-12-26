@@ -367,7 +367,6 @@
  },
  "Snap": {
   "checked_at": "2026-11-21T21:15:17.360804+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-22T00:22:55.464488+00:00",
   "platform": "workdaysite",
   "slug": "wd1|snapchat|snap"
@@ -502,6 +501,12 @@
   "checked_at": "2026-11-09T00:00:04.081424+00:00",
   "platform": null,
   "slug": null
+ },
+ "aquatic": {
+  "checked_at": "2026-12-26T14:28:34.485605+00:00",
+  "consecutive_failures": 1,
+  "platform": "ashby",
+  "slug": "aquatic"
  },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
@@ -724,7 +729,6 @@
  },
  "fidelity": {
   "checked_at": "2026-11-14T18:50:32.316871+00:00",
-  "consecutive_failures": 1,
   "deep_scanned_at": "2026-11-16T01:59:57.398146+00:00",
   "platform": "workdaysite",
   "slug": "wd1|fmr|FidelityCareers"
