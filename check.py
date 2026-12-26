@@ -311,16 +311,22 @@ def send_poke(text: str) -> None:
         "Send me a notification with the following internship alert. Relay it "
         "exactly as written — do not summarize, rephrase, or add commentary:\n\n" + text
     )
-    # Poke has no documented length limit; iMessage/SMS split long texts on delivery
-    resp = requests.post(
-        "https://poke.com/api/v1/inbound/api-message",
-        headers={"Authorization": f"Bearer {key}"},
-        json={"message": payload},
-        timeout=30,
-    )
+    # Poke has no documented length limit; iMessage/SMS split long texts on delivery.
+    # Best-effort: Poke is a flaky secondary sink (an expired key 401'd every run in
+    # Dec 2026). Raising here failed the run, so state never saved and Discord got the
+    # same alerts again on every pass. Log and move on; Discord/buffer still fail loud.
+    try:
+        resp = requests.post(
+            "https://poke.com/api/v1/inbound/api-message",
+            headers={"Authorization": f"Bearer {key}"},
+            json={"message": payload},
+            timeout=30,
+        )
+    except requests.RequestException as e:
+        print(f"WARNING: Poke request failed, skipping: {e}", file=sys.stderr)
+        return
     if not resp.ok:
-        print(f"Poke error {resp.status_code}: {resp.text}", file=sys.stderr)
-        resp.raise_for_status()
+        print(f"WARNING: Poke error {resp.status_code}, skipping: {resp.text}", file=sys.stderr)
 
 
 def alert_payload(text: str) -> dict:
@@ -444,7 +450,8 @@ def wake_buffer() -> None:
 def send_all(discord_text: str, plain_text: str, alert_file: Path = ALERT_FILE) -> None:
     """Fan one alert out to every sink, each attempt independent.
 
-    send_discord and send_poke both raise on a bad response, and the buffer
+    send_discord raises on a bad response (send_poke is best-effort and never
+    raises), and the buffer
     push used to sit last in a bare sequence -- so a hiccup in either one meant
     the buffer silently never saw an alert that had already reached Discord.
     Give every sink its own attempt, then re-raise at the end so a delivery
