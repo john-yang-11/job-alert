@@ -368,6 +368,7 @@
  },
  "Snap": {
   "checked_at": "2026-12-26T18:27:56.885574+00:00",
+  "deep_scanned_at": "2026-12-26T19:10:47.054990+00:00",
   "platform": "workdaysite",
   "slug": "wd1|snapchat|snap"
  },
@@ -504,7 +505,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-26T14:28:34.485605+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "ashby",
   "slug": "aquatic"
  },
