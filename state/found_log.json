@@ -1,12 +1,5 @@
 [
  {
-  "company": "Samsung Research America",
-  "title": "Software Engineer Intern - Knox Security",
-  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
-  "source": "repo",
-  "found_at": "2026-12-18T02:07:11.865963+00:00"
- },
- {
   "company": "TikTok",
   "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
   "url": "https://lifeattiktok.com/search/7716921021072296245",
@@ -13998,5 +13991,12 @@
   "url": "https://go.vansh.nyc/29N",
   "source": "repo",
   "found_at": "2026-12-27T02:27:51.308711+00:00"
+ },
+ {
+  "company": "Cisco",
+  "title": "Site Reliability Engineer I (Intern) - United States",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867",
+  "source": "priority",
+  "found_at": "2026-12-27T08:21:40.521477+00:00"
  }
 ]

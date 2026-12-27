@@ -144,7 +144,7 @@
  },
  "GitHub": {
   "checked_at": "2026-12-15T01:40:30.911446+00:00",
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "platform": "careersite",
   "slug": "https://www.github.careers"
  },
