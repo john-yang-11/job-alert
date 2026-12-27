@@ -483,7 +483,7 @@
   "slug": "andurilindustries"
  },
  "appian": {
-  "checked_at": "2026-11-27T15:33:17.052288+00:00",
+  "checked_at": "2026-12-27T16:36:08.597496+00:00",
   "platform": "greenhouse",
   "slug": "appian"
  },
@@ -496,12 +496,6 @@
   "checked_at": "2026-11-09T00:00:04.081424+00:00",
   "platform": null,
   "slug": null
- },
- "aquatic": {
-  "checked_at": "2026-12-26T14:28:34.485605+00:00",
-  "consecutive_failures": 5,
-  "platform": "ashby",
-  "slug": "aquatic"
  },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
