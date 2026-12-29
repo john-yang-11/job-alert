@@ -498,7 +498,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-29T17:56:56.374496+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "ashby",
   "slug": "aquatic"
  },
