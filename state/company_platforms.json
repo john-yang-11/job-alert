@@ -244,7 +244,7 @@
   "slug": null
  },
  "NVIDIA": {
-  "checked_at": "2026-11-22T22:04:11.974908+00:00",
+  "checked_at": "2026-12-30T01:39:28.522250+00:00",
   "platform": "workday",
   "slug": "nvidia|wd5|NVIDIAExternalCareerSite"
  },
@@ -1148,8 +1148,7 @@
   "slug": null
  },
  "visa": {
-  "checked_at": "2026-11-22T22:04:34.161210+00:00",
-  "deep_scanned_at": "2026-12-20T21:36:25.486509+00:00",
+  "checked_at": "2026-12-30T01:39:30.400418+00:00",
   "platform": "workday",
   "slug": "visa|wd5|Visa"
  },

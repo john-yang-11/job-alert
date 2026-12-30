@@ -1,12 +1,5 @@
 [
  {
-  "company": "Anduril",
-  "title": "Software Engineer Intern - Connected Warfare",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
-  "source": "repo",
-  "found_at": "2026-12-21T07:08:11.677067+00:00"
- },
- {
   "company": "Tesla",
   "title": "Software Engineer Intern - Service Engineering Toolbox Team",
   "url": "https://www.tesla.com/careers/search/job/293239",
@@ -13998,5 +13991,12 @@
   "url": "https://go.vansh.nyc/2cC",
   "source": "repo",
   "found_at": "2026-12-29T23:26:50.422871+00:00"
+ },
+ {
+  "company": "adobe",
+  "title": "2027 Intern - GTM AI Engineer Intern",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+  "source": "priority",
+  "found_at": "2026-12-30T01:43:30.120109+00:00"
  }
 ]
