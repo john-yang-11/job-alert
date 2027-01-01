@@ -452,11 +452,13 @@
  },
  "abbott": {
   "checked_at": "2026-12-24T15:05:28.389393+00:00",
+  "deep_scanned_at": "2027-01-01T03:16:32.671209+00:00",
   "platform": "workday",
   "slug": "abbott|wd5|AbbottCareers"
  },
  "adobe": {
   "checked_at": "2026-12-30T19:26:33.606293+00:00",
+  "deep_scanned_at": "2027-01-01T03:16:32.671209+00:00",
   "platform": "workday",
   "slug": "adobe|wd5|external_experienced"
  },
@@ -497,7 +499,7 @@
  },
  "aquatic": {
   "checked_at": "2026-12-31T07:56:55.615218+00:00",
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "platform": "ashby",
   "slug": "aquatic"
  },
