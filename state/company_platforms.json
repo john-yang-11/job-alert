@@ -497,12 +497,6 @@
   "platform": null,
   "slug": null
  },
- "aquatic": {
-  "checked_at": "2026-12-31T07:56:55.615218+00:00",
-  "consecutive_failures": 5,
-  "platform": "ashby",
-  "slug": "aquatic"
- },
  "asana": {
   "checked_at": "2026-12-14T23:24:24.203949+00:00",
   "platform": "greenhouse",
@@ -816,7 +810,7 @@
  },
  "kalshi": {
   "checked_at": "2026-11-14T18:51:37.275882+00:00",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "platform": "greenhouse",
   "slug": "kalshi"
  },
